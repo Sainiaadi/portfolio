@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aaditya Kumar Saini | Portfolio</title>
+  <style>
+    * {margin: 0; padding: 0; box-sizing: border-box; font-family: "Poppins", sans-serif;}
+    body {background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); color: #fff;}
+    a {text-decoration: none; color: inherit;}
+    section {padding: 80px 10%;}
+
+    header {position: fixed; top: 0; width: 100%; background: rgba(0,0,0,0.6);
+      backdrop-filter: blur(8px); padding: 20px 10%; display: flex; justify-content: space-between; align-items: center; z-index: 100;}
+    header h1 {font-size: 24px; color: #00f7ff;}
+    header nav a {margin: 0 15px; font-weight: 500; transition: 0.3s;}
+    header nav a:hover {color: #00f7ff;}
+
+    .hero {height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;}
+    .hero h2 {font-size: 48px; margin-bottom: 15px; animation: fadeInDown 1s;}
+    .hero p {font-size: 20px; opacity: 0.8; margin-bottom: 20px; animation: fadeInUp 1.2s;}
+    .btn {padding: 12px 30px; background: #00f7ff; color: #000; font-weight: 600; border-radius: 30px; transition: 0.3s;}
+    .btn:hover {background: #00c6ff; transform: scale(1.05);}
+
+    h3.section-title {font-size: 32px; text-align: center; margin-bottom: 40px; color: #00f7ff;}
+
+    .about {display: flex; gap: 40px; align-items: center; flex-wrap: wrap;}
+    .about img {width: 250px; border-radius: 20px; box-shadow: 0 0 20px rgba(0,255,255,0.4);}
+    .about-text {flex: 1;}
+
+    .skills {display: flex; flex-wrap: wrap; gap: 15px; justify-content: center;}
+    .skill {padding: 12px 20px; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 12px; transition: 0.3s;}
+    .skill:hover {background: #00f7ff; color: #000;}
+
+    .projects {display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;}
+    .project {background: rgba(255,255,255,0.08); padding: 20px; border-radius: 16px; transition: 0.3s; text-align: center;}
+    .project:hover {transform: translateY(-8px); background: rgba(0,247,255,0.2);}
+
+    .achievements {list-style: none; max-width: 800px; margin: auto; padding: 0;}
+    .achievements li {margin-bottom: 12px; background: rgba(255,255,255,0.08); padding: 12px; border-radius: 8px;}
+
+    .contact {text-align: center;}
+    .contact p {margin: 8px 0; font-size: 18px;}
+    .contact a {color: #00f7ff;}
+
+    footer {text-align: center; padding: 20px; background: rgba(0,0,0,0.5); margin-top: 50px;}
+
+    @keyframes fadeInDown {from{opacity:0; transform:translateY(-20px);} to{opacity:1; transform:translateY(0);}}
+    @keyframes fadeInUp {from{opacity:0; transform:translateY(20px);} to{opacity:1; transform:translateY(0);}}
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Aaditya Kumar Saini</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <h2>Hi, I'm Aaditya 👋</h2>
+    <p>IDD Mathematics & Computing @ IIT (BHU) Varanasi | Competitive Programmer | Full-Stack Developer</p>
+    <a href="#projects" class="btn">View My Work</a>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h3 class="section-title">About Me</h3>
+    <div class="about">
+      <img src="https://via.placeholder.com/250" alt="Aaditya">
+      <div class="about-text">
+        <p>
+          I’m pursuing an Integrated Dual Degree in Mathematical Sciences at IIT (BHU), Varanasi. 
+          Passionate about problem solving, software engineering, and building impactful solutions. 
+          Skilled in competitive programming and full-stack web development.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h3 class="section-title">Skills</h3>
+    <div class="skills">
+      <div class="skill">C</div>
+      <div class="skill">C++</div>
+      <div class="skill">Python</div>
+      <div class="skill">SQL</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">Node.js</div>
+      <div class="skill">Express.js</div>
+      <div class="skill">PostgreSQL</div>
+      <div class="skill">REST APIs</div>
+      <div class="skill">Bootstrap 5</div>
+      <div class="skill">Git</div>
+      <div class="skill">VS Code</div>
+      <div class="skill">DSA</div>
+      <div class="skill">OOP</div>
+      <div class="skill">DBMS</div>
+      <div class="skill">Operating Systems</div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h3 class="section-title">Projects</h3>
+    <div class="projects">
+      <div class="project"><h4>Multi-User Book Notes with AI</h4><p>Full-stack app with Node.js, Express, PostgreSQL, and AI workflows (Google Gemini & OpenLibrary API).</p></div>
+      <div class="project"><h4>Intelligent Othello Game</h4><p>Implemented MiniMax with α-β pruning, C++ game engine with smart AI opponent.</p></div>
+      <div class="project"><h4>OS Process Scheduler Simulator</h4><p>C++ simulator for CPU scheduling (FCFS, SJF, Priority, RR, MLQ, MLFQ) with Gantt chart visualization.</p></div>
+    </div>
+  </section>
+
+  <!-- Achievements -->
+  <section id="achievements">
+    <h3 class="section-title">Honours & Achievements</h3>
+    <ul class="achievements">
+      <li>Pupil on Codeforces (max rating 1364)</li>
+      <li>3★ on CodeChef (max rating 1797)</li>
+      <li>Global Rank 37 in CodeChef Starter #182</li>
+      <li>Global Rank 1353 in Codeforces Round #996 (Div 2)</li>
+      <li>AIR 5314 in JEE Advanced 2022</li>
+      <li>98.75 percentile in JEE Mains 2022 (AIR 11362)</li>
+    </ul>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h3 class="section-title">Contact</h3>
+    <div class="contact">
+      <p><strong>Phone:</strong> 9536114086</p>
+      <p><strong>Email:</strong> <a href="mailto:aadityasaini1019@gmail.com">aadityasaini1019@gmail.com</a></p>
+      <p><strong>Address:</strong> Vill. Gandhinagar, Post- Gangoh, Teh. Nakur, Saharanpur, Uttar Pradesh</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Aaditya Kumar Saini | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
